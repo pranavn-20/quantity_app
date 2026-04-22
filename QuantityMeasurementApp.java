@@ -38,8 +38,8 @@ public class QuantityMeasurementApp {
             }
 
         } catch (IllegalArgumentException e) {
-            System.out.println("Error: " + e.getMessage());
+            System.out.println("Error : " + e.getMessage());
         }
     }
 }
-}
+
